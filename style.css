@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: url(/image/Gunung.jpg);
+    background-position: center;
+    background-size: 100vw 120vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+  max-width: 600px;
+  padding: 20px 30px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  width: 400px;
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.container p{
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+
+#todo-entry-box:focus {
+    border-color: #4CAF50;
+   
+}
+
+.pretty-button {
+    background-color: #8f83cd;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin: 5px 3px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+#todo-from {
+     display: flex;
+    justify-content: center;
+    gap: 10px; /* jarak antara input & tombol */
+    margin-bottom: 15px;
+}
+
+#todo-entry-box {
+    flex: 1;
+    max-width: 250px;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+.pretty-button:hover {
+    background-color: #626262;
+}
+
+#todo-list {
+    margin-top: 10px;
+    padding-left: 20px;
+    min-height: 0; /* hilangkan tinggi default */
+}
+
+#todo-list li {
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+#todo-list li.completed {
+    text-decoration: line-through;
+    color: #888;
+    background: #e8e8e8;
+}
+
+/* Wrapper tombol kontrol */
+#control-wrapper {
+    margin-top: 12px;
+    text-align: center;
+}
